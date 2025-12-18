@@ -1,0 +1,244 @@
+.listing-detail-page {
+  background-color: var(--gray-50);
+}
+
+.listing-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.listing-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.listing-image-gallery {
+  margin-bottom: 2rem;
+}
+
+.listing-main-image {
+  width: 100%;
+  height: 400px;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  background-color: var(--gray-200);
+}
+
+.listing-main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.listing-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.listing-thumbnails img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.listing-thumbnails img:hover {
+  transform: scale(1.05);
+}
+
+.listing-detail-content {
+  display: grid;
+  gap: 2rem;
+}
+
+.listing-main-info {
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: 0.75rem;
+  box-shadow: var(--shadow);
+}
+
+.listing-title-section {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.listing-type-badge {
+  display: inline-block;
+  background-color: var(--gray-100);
+  padding: 0.375rem 0.875rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--gray-700);
+  margin-bottom: 1rem;
+}
+
+.listing-detail-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 0.5rem;
+}
+
+.listing-location {
+  color: var(--gray-600);
+  font-size: 1rem;
+}
+
+.listing-rating-section {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.listing-rating-display {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.listing-rating-stars {
+  font-size: 1.5rem;
+  display: flex;
+  gap: 0.25rem;
+}
+
+.listing-rating-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.listing-rating-text strong {
+  font-size: 1.5rem;
+  color: var(--gray-900);
+}
+
+.listing-rating-text span {
+  font-size: 0.875rem;
+  color: var(--gray-600);
+}
+
+.listing-price-section {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.listing-price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.listing-price-label {
+  font-size: 1rem;
+  color: var(--gray-600);
+  margin-left: 0.5rem;
+}
+
+.listing-description-section,
+.listing-amenities-section,
+.listing-contact-section,
+.listing-map-section,
+.listing-reviews-section {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.listing-reviews-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.listing-description-section h2,
+.listing-amenities-section h2,
+.listing-contact-section h2,
+.listing-map-section h2,
+.listing-reviews-section h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--gray-900);
+  margin-bottom: 1rem;
+}
+
+.listing-description-section p {
+  color: var(--gray-700);
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.amenities-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.amenity-tag {
+  background-color: var(--gray-100);
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--gray-700);
+  font-weight: 500;
+}
+
+.contact-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.listing-map {
+  margin-top: 1rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+@media (max-width: 768px) {
+  .listing-detail-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .listing-main-image {
+    height: 250px;
+  }
+
+  .listing-thumbnails {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .listing-main-info {
+    padding: 1.5rem;
+  }
+
+  .listing-detail-title {
+    font-size: 1.5rem;
+  }
+
+  .listing-price {
+    font-size: 1.5rem;
+  }
+
+  .contact-buttons {
+    flex-direction: column;
+  }
+
+  .contact-buttons .btn {
+    width: 100%;
+  }
+}
+
